@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="14dp"
+        android:background="#404752" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Number Pad &amp; Media Controls"
+        android:textColor="@color/text_primary"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- Media Controls Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/keyPrev"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/btn_sheet_key"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⏮"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/keyRew"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_sheet_key"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⏪"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/keyPlayPause"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1.2"
+            android:background="@drawable/btn_sheet_key"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⏯"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/keyFwd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_sheet_key"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⏩"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/keyNext"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_sheet_key"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="⏭"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp" />
+    </LinearLayout>
+
+    <!-- Digits 1-3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/num1" style="@style/Widget.AppCompat.TextView" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="1" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="2" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="3" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Digits 4-6 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/num4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="4" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="5" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="6" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Digits 7-9 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/num7" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="7" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num8" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="8" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num9" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="9" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- INFO | 0 | DEL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/keyInfo" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="INFO" android:textColor="@color/text_secondary" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/num0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="0" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:id="@+id/keySubtitles" android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="8dp" android:layout_weight="1" android:background="@drawable/btn_sheet_key" android:clickable="true" android:focusable="true" android:gravity="center" android:text="CC / SUB" android:textColor="@color/text_secondary" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Color Buttons: Red / Green / Yellow / Blue -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/colorRed"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#E53935"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <View
+            android:id="@+id/colorGreen"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="#43A047"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <View
+            android:id="@+id/colorYellow"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="#FDD835"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <View
+            android:id="@+id/colorBlue"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="#1E88E5"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+</LinearLayout>

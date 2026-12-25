@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0E1013</color>
+    <color name="bg_screen_bottom">#15181D</color>
+    <color name="chassis_top">#24282E</color>
+    <color name="chassis_bottom">#15181C</color>
+    <color name="chassis_stroke">#333942</color>
+
+    <color name="btn_dark_top">#343A43</color>
+    <color name="btn_dark_bottom">#23272E</color>
+    <color name="btn_dark_pressed">#464E5A</color>
+    <color name="btn_dark_stroke">#3F4651</color>
+
+    <color name="btn_grey_top">#E2E6EA</color>
+    <color name="btn_grey_bottom">#C7CDD4</color>
+    <color name="btn_grey_pressed">#F2F5F7</color>
+    <color name="btn_grey_stroke">#AAB1BA</color>
+
+    <color name="dpad_ring">#CFD5DC</color>
+    <color name="dpad_ring_highlight">#E7EBEF</color>
+    <color name="dpad_ring_pressed">#B6BEC8</color>
+    <color name="dpad_center_top">#2E333B</color>
+    <color name="dpad_center_bottom">#1E2228</color>
+    <color name="dpad_center_pressed">#414852</color>
+
+    <color name="pill_white">#F7F8FA</color>
+    <color name="pill_white_pressed">#E1E5EA</color>
+    <color name="pill_divider">#DCE0E5</color>
+
+    <color name="icon_light">#ECEFF3</color>
+    <color name="icon_dark">#22262C</color>
+    <color name="text_primary">#F3F5F8</color>
+    <color name="text_secondary">#9AA3AF</color>
+
+    <color name="status_connected">#22C55E</color>
+    <color name="status_standby">#F59E0B</color>
+    <color name="status_connecting">#38BDF8</color>
+    <color name="status_disconnected">#EF4444</color>
+
+    <color name="brand_netflix">#E50914</color>
+    <color name="brand_prime_text">#141920</color>
+    <color name="brand_prime_arrow">#00A8E1</color>
+    <color name="brand_guard">#12B981</color>
+    <color name="brand_media">#3B82F6</color>
+    <color name="brand_youtube">#FF0000</color>
+    <color name="brand_tcl_red">#E60012</color>
+    <color name="accent_red_key">#E04F5F</color>
+
+    <color name="sheet_bg">#1B1F25</color>
+    <color name="input_bg">#262B33</color>
+    <color name="input_stroke">#3E4652</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle remote body silhouette -->
+    <path
+        android:fillColor="#2D333B"
+        android:strokeColor="#4A525E"
+        android:strokeWidth="1.5"
+        android:pathData="M42,22 L66,22 C71,22 75,26 75,31 L75,77 C75,82 71,86 66,86 L42,86 C37,86 33,82 33,77 L33,31 C33,26 37,22 42,22 Z" />
+    <!-- Power dot -->
+    <path
+        android:fillColor="#E60012"
+        android:pathData="M62,31 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Iconic light-grey circular D-Pad ring -->
+    <path
+        android:fillColor="#D5DBE2"
+        android:pathData="M54,53 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0" />
+    <path
+        android:fillColor="#23272E"
+        android:pathData="M54,53 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    <!-- White pill shortcut -->
+    <path
+        android:fillColor="#F7F8FA"
+        android:pathData="M43,72 L65,72 C67,72 68.5,73.5 68.5,75.5 C68.5,77.5 67,79 65,79 L43,79 C41,79 39.5,77.5 39.5,75.5 C39.5,73.5 41,72 43,72 Z" />
+</vector>

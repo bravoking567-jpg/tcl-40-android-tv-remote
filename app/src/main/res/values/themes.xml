@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TCLRemote" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_screen</item>
+        <item name="android:navigationBarColor">@color/bg_screen_bottom</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="colorPrimary">@color/brand_tcl_red</item>
+        <item name="colorSecondary">@color/dpad_ring</item>
+        <item name="colorSurface">@color/sheet_bg</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="BottomSheetDialogDark" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyleDark</item>
+    </style>
+
+    <style name="BottomSheetStyleDark" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/sheet_bg</item>
+    </style>
+</resources>

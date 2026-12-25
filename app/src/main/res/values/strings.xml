@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TCL Remote</string>
+    <string name="brand_tcl">TCL</string>
+    <string name="status_tap_to_connect">Tap to connect TV</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_standby">Standby</string>
+</resources>
